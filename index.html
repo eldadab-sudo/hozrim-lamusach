@@ -406,7 +406,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
             <p class="small" id="reminderHint" style="margin-bottom:10px">בחרו לקוח מהטבלה (כפתור «הודעה») וההודעה תיבנה כאן.</p>
             <textarea id="reminderText" aria-label="טקסט הודעת התזכורת" placeholder="ההודעה תופיע כאן…"></textarea>
             <div class="action-row">
-              <a class="round-icon wa-bg" id="reminderWa" href="#" target="_blank" rel="noopener" aria-label="שליחת התזכורת בוואטסאפ" title="שליחה בוואטסאפ">
+              <a class="round-icon wa-bg" id="reminderWa" href="https://api.whatsapp.com/send" target="_blank" rel="noopener" aria-label="שליחת התזכורת בוואטסאפ" title="שליחה בוואטסאפ">
                 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5.1 2.4 7.2L4 29l7.1-2.3c1.5.8 3.2 1.2 4.9 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.3 1.1 1-3.2-.2-.3c-.9-1.4-1.4-3.1-1.4-4.8 0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.6-8.7 8.6zm4.8-6.5c-.3-.1-1.6-.8-1.8-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.4-1.2-4-2.6-5-4.4-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.4c0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.6-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
               </a>
               <button class="btn btn-light" id="copyReminder" type="button">העתקת ההודעה</button>
@@ -501,10 +501,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
           <h3>בקשת ההצטרפות שלכם</h3>
           <textarea id="joinMessage" readonly aria-label="טקסט בקשת ההצטרפות" style="min-height:170px"></textarea>
           <div class="action-row">
-            <a class="round-icon wa-bg" id="joinWa" href="#" target="_blank" rel="noopener" aria-label="שליחת בקשת ההצטרפות בוואטסאפ" title="שליחה בוואטסאפ">
+            <a class="round-icon wa-bg" id="joinWa" href="https://api.whatsapp.com/send" target="_blank" rel="noopener" aria-label="שליחת בקשת ההצטרפות בוואטסאפ" title="שליחה בוואטסאפ">
               <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5.1 2.4 7.2L4 29l7.1-2.3c1.5.8 3.2 1.2 4.9 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.3 1.1 1-3.2-.2-.3c-.9-1.4-1.4-3.1-1.4-4.8 0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.6-8.7 8.6zm4.8-6.5c-.3-.1-1.6-.8-1.8-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.4-1.2-4-2.6-5-4.4-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.4c0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.6-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.6-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
             </a>
-            <a class="round-icon mail-bg" id="joinMail" href="#" aria-label="שליחת בקשת ההצטרפות במייל" title="שליחה במייל">
+            <a class="round-icon mail-bg" id="joinMail" href="mailto:?subject=%D7%91%D7%A7%D7%A9%D7%AA%20%D7%94%D7%A6%D7%98%D7%A8%D7%A4%D7%95%D7%AA" aria-label="שליחת בקשת ההצטרפות במייל" title="שליחה במייל">
               <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7h24a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zm12 10.2L5.4 9h21.2L16 17.2zM5 11.1V23h22V11.1l-11 8.4L5 11.1z"/></svg>
             </a>
             <button class="btn btn-light" id="copyJoin" type="button">העתקת הבקשה</button>
@@ -570,8 +570,8 @@ function fallbackCopy(text, okMsg){
   var ta = document.createElement("textarea");
   ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
   document.body.appendChild(ta); ta.select();
-  try { document.execCommand("copy"); toast(okMsg); }
-  catch(e){ toast("סמנו את הטקסט והעתיקו ידנית"); }
+  var ok=false; try { ok=document.execCommand("copy"); } catch(e){}
+  toast(ok ? okMsg : "סמנו את הטקסט והעתיקו ידנית");
   document.body.removeChild(ta);
 }
 function esc(s){
@@ -618,7 +618,9 @@ var selectedId = null;
 function loadClients(){
   try {
     var raw = localStorage.getItem(LS_KEY);
-    if(raw){ var arr = JSON.parse(raw); if(Array.isArray(arr) && arr.length) return arr; }
+    if(raw){ var arr = JSON.parse(raw);
+      if(Array.isArray(arr)) return arr.filter(function(c){ return c && typeof c.name==="string" && typeof c.car==="string" && typeof c.test==="string" && STATUS_LABEL[c.status]; })
+        .map(function(c,i){ if(typeof c.id!=="number") c.id=i+1; if(typeof c.plate!=="string") c.plate=""; return c; }); }
   } catch(e){}
   return sampleClients();
 }
